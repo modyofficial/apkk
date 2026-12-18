@@ -32,6 +32,9 @@ jobs:
       - name: Install dependencies
         run: npm ci --legacy-peer-deps
 
+      - name: Fix Expo dependency versions
+        run: npx expo install --fix
+
       - name: Typecheck
         run: npx tsc --noEmit
 
